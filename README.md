@@ -22,7 +22,7 @@
 
     作业文件名: 创建10-16文件夹，里边创建page-structure.html
 
-    提交内容: 创建HTML的基础机构，修改页面结构，对照上课配发的讲义完成基础页面结构，详细代码可以参考 [页面结构](https://gitee.com/loveagri/2026-front/blob/master/10-16/page-structure.html)，通过服务可以运行页面，然后提交到Gitee
+    提交内容: 创建HTML的基础机构，修改页面结构，对照上课配发的讲义完成基础页面结构，详细代码可以参考[页面结构](https://gitee.com/loveagri/2026-front/blob/master/10-16/page-structure.html)，通过服务可以运行页面，然后提交到Gitee
 
 
     附属作业: 完成对配发的`页面结构`讲义整个页面的复习，尤其是section以后的内容进行自学，参考[HTML](https://www.runoob.com/html/html-elements.html)
