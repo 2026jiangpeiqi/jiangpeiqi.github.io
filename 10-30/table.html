@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+    <link rel="stylesheet" href="../11-06/import.css">
+    <style>
+        table tbody tr:nth-of-type(odd){
+            background: yellowgreen;
+        }
+        table tbody tr:nth-of-type(even){
+            background: purple;
+        }
+
+    </style>
+</head>
+
+<body>
+    <h3>学生信息</h3>
+    <table border="1">
+        <!-- <caption>学生信息</caption> -->
+        <thead>
+            <tr>
+                <td>学号</td>
+                <td>姓名</td>
+                <td>成绩</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>张三</td>
+                <td>100</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td >赵四</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>王五</td>
+                <td>56</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td colspan="2" rowspan="2">5-李留-100</td>
+                <!-- <td>57</td> -->
+            </tr>
+            <tr>
+                <td>5</td>
+                <!-- <td>孙浩</td> -->
+                <!-- <td>78</td> -->
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

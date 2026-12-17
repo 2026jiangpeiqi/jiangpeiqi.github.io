@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        a:link {
+            color: purple
+        }
+
+        a:visited {
+            color: green
+        }
+
+        section {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+
+            /* &:hover {
+                background-color: blue;
+            } */
+        }
+
+        /* input {
+            outline: auto;
+            outline-color: red;
+
+            &:focus {
+                outline-color: green;
+            }
+        } */
+
+        ul li {
+            color: #ddd;
+
+            &:nth-child(2n-1) {
+                color: red;
+            }
+
+            /* &:not(:first-child) {
+                color: blue;
+            } */
+        }
+
+        /* :empty {
+            background-color: yellowgreen;
+        } */
+
+        article span:only-of-type {
+            color: red;
+        }
+
+        /* input {
+            background-color: #fff;
+            &:checked{
+                outline-color: pink;
+            }
+        } */
+        input:invalid {
+            background-color: red;
+        }
+
+        input:valid {
+            background-color: green;
+        }
+
+        p::first-line {
+            font-weight: bold;
+            font-size: 50px;
+        }
+
+        p::before {
+            content: attr(aaa);
+        }
+        p::after{
+            content: 'END';
+        }
+    </style>
+</head>
+
+<body>
+    <p aaa="母亲">我很爱我的祖国,选择每个 p 元素的首行选择每个 p 元素的首行选择每个 p 元素的首行选择每个 p 元素的首行选择每个 p 元素的首行选择每个 p 元素的首行</p>
+    <hr>
+    <input type="email" name="" id="">
+    <hr>
+    <input type="checkbox" name="sex" id="" value="boy">
+    <input type="checkbox" name="sex" id="" value="girl">
+    <article>
+        <span>yuxian.com</span>
+        <aside>
+            <span>houdunwang.com</span>
+            <span>houdunwang.com</span>
+        </aside>
+    </article>
+
+    <hr>
+    <ul>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+        <li>4</li>
+        <li>5</li>
+        <li>6</li>
+        <li>7</li>
+        <li>8</li>
+        <li>9</li>
+    </ul>
+    <hr>
+    <a target="_blank" href="https://www.baidu.com">百度</a>
+    <hr>
+    <section></section>
+    <hr>
+    <input type="text">
+    <hr>
+</body>
+
+</html>
